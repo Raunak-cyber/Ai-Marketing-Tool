@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101a45" />
+    <title>Meridian — Marketing OS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <div class="brand-lockup">
+          <div class="brand-mark"><span></span><span></span><span></span></div>
+          <div><strong>meridian</strong><small>MARKETING OS</small></div>
+        </div>
+
+        <div class="workspace-picker">
+          <p class="eyebrow">ACTIVE WORKSPACE</p>
+          <button class="business-switcher" id="businessSwitcher" aria-expanded="false">
+            <span class="business-avatar" id="switcherAvatar">LO</span>
+            <span class="switcher-text"><strong id="switcherName">Lumen Orthodontics</strong><small id="switcherMeta">Healthcare · Mumbai</small></span>
+            <span class="chevron">⌄</span>
+          </button>
+          <div class="business-menu" id="businessMenu"></div>
+        </div>
+
+        <nav class="main-nav" aria-label="Main navigation">
+          <p class="eyebrow">OPERATING SYSTEM</p>
+          <button class="nav-item active" data-view="dashboard"><i>▦</i>Overview</button>
+          <button class="nav-item" data-view="command"><i>✧</i>Command center <span class="nav-badge green">NEW</span></button>
+          <button class="nav-item" data-view="intelligence"><i>◌</i>Intelligence</button>
+          <button class="nav-item" data-view="strategy"><i>◇</i>Strategy</button>
+          <button class="nav-item" data-view="website"><i>⌘</i>Website &amp; CRO <span class="nav-badge">3</span></button>
+          <button class="nav-item" data-view="content"><i>✦</i>Content studio</button>
+          <button class="nav-item" data-view="crm"><i>◎</i>CRM <span class="nav-badge green">12</span></button>
+          <button class="nav-item" data-view="automation"><i>↗</i>Automations</button>
+          <button class="nav-item" data-view="reports"><i>▤</i>Reports</button>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <button class="new-business" id="newBusiness"><span>+</span> Add new business</button>
+          <div class="user-card"><div class="user-avatar">RS</div><div><strong>Rounak Singh</strong><small>Agency workspace</small></div><button class="more">•••</button></div>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button>
+          <div class="breadcrumb"><span id="viewCrumb">Overview</span><span>/</span><b id="currentDate"></b></div>
+          <div class="top-actions">
+            <button class="icon-button" id="searchButton" aria-label="Search">⌕</button>
+            <button class="icon-button notification" aria-label="Notifications">♧<span></span></button>
+            <button class="help-button">?</button>
+          </div>
+        </header>
+
+        <section id="viewRoot"></section>
+      </main>
+    </div>
+
+    <div class="modal-backdrop" id="onboardingModal" aria-hidden="true">
+      <section class="onboarding-modal" role="dialog" aria-modal="true" aria-labelledby="onboardingTitle">
+        <button class="modal-close" data-close-modal aria-label="Close">×</button>
+        <div class="onboarding-progress"><span class="is-active"></span><span></span><span></span></div>
+        <div id="onboardingContent"></div>
+      </section>
+    </div>
+
+    <div class="toast" id="toast"><span>✓</span><p id="toastText">Saved</p></div>
+    <script src="app.js"></script>
+  </body>
+</html>
